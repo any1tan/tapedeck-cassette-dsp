@@ -1,0 +1,20 @@
+{
+  "name": "tapedeck-cassette-dsp",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline analog cassette DSP engine and POSIX CLI: Type I/II/IV tanh hysteresis saturation, 75 Hz head-bump biquad EQ, Catmull-Rom wow/flutter delay lines, Dolby-B hiss gate, dead-air voice-memo trimmer, and 75-fps CUE / Philips J-Card exporters.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/any1tan/tapedeck-cassette-dsp.git"
+  },
+  "bin": {
+    "tapedeck": "./cli/tapedeck-cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/open_core.test.mjs"
+  }
+}
