@@ -11,6 +11,17 @@ Zero-dependency offline **analog cassette DSP engine and POSIX CLI** implementin
 - **Dolby-B Hiss Gate & Voice-Memo Dead-Air Trimmer**: Seeded oxide hiss filtered through an envelope-tracking `-8.5 dB` high-shelf gate (`2.6 kHz`), plus `20 ms` RMS dead-air detection with `8 ms` half-cosine splice fades and automatic Side-A / Side-B chapter splitting.
 - **Four Deterministic Exporters**: Master `.WAV` (16/24/32-bit), J-Card Tracklist `.MD`, `75 fps` CDDA/Podcast `.CUE`, and CSP-locked (`default-src 'none'`) XSS-escaped printable Philips J-Card Sleeve `.HTML`.
 
+## Open-Core (MIT Free) vs. TapeDeck Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [TapeDeck Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/480c6fae7e) |
+| --- | --- | --- |
+| RIFF/WAVE 16/24/32f IEC Type I/II/IV `tanh` hysteresis, `62–86 Hz` head-bump biquad, Catmull-Rom wow/flutter, Dolby-B gate & `.WAV`/`.CUE`/J-Card `.HTML` CLI | Included (`MIT`) | Included (`MIT`) |
+| Deterministic verification suite (`node --test test/open_core.test.mjs`) & local CI automation | Included | Included |
+| Offline HTML5 Tactile Cassette Deck Studio (`connect-src 'none'`, `.woff2` fonts) + Chrome/Firefox MV3 Extension + Priority Mastering Presets | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/480c6fae7e)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download TapeDeck Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/480c6fae7e)** — Offline HTML5 Studio + Chrome/Firefox MV3 Extension + Priority Presets · All bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
 ---
 
 ## Quickstart (Node.js >= 20, Zero `npm install` Needed)
@@ -77,15 +88,9 @@ console.log(result.metrics.deadAirSavedPct, result.chapters.length, masterWavByt
 
 ---
 
-## Open-Core MIT vs Offline Audio Pro Studio Suites ($19 One-Time)
+## Offline Audio Pro Studio Bundles (`$19` One-Time)
 
-| Capability | MIT Open-Core (This Repo) | Offline Audio Pro Desktop & MV3 Suites ($19 One-Time) |
-| --- | --- | --- |
-| Type I/II/IV `tanh` Hysteresis, Head-Bump Biquad, Catmull-Rom Wow/Flutter & Dolby-B (`ESM` + `CLI`) | Included | Included |
-| Dead-Air Trimmer, Side-A/B Splitter & 4 Deterministic Exporters (`.WAV`, `.MD`, `.CUE`, J-Card `.HTML`) | Included | Included |
-| Offline macOS HTML5 Tactile Deck UI (`connect-src 'none'`, self-hosted `.woff2` fonts) & MV3 Extensions | — | Included |
-| Companion LUFS / True-Peak / Stem Null-Test & BPM/Camelot Pro Suites | — | Included |
-
+- **TapeDeck Studio Pro (`$19` One-Time Instant `.ZIP`)**: **[https://ko-fi.com/s/480c6fae7e](https://ko-fi.com/s/480c6fae7e)**
 - **StemMeter LUFS & Stem Null-Test Studio Pro (`$19` One-Time)**: **[https://ko-fi.com/s/c0c97db615](https://ko-fi.com/s/c0c97db615)**
 - **BPM Checker & Camelot Key Studio Pro (`$19` One-Time)**: **[https://ko-fi.com/s/b8e4d4624b](https://ko-fi.com/s/b8e4d4624b)**
 - **Browser-Local WebAudio Chord & Key Studio**: **[https://chordfinderfromaudio.com/](https://chordfinderfromaudio.com/)**
